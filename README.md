@@ -1,0 +1,1 @@
+Raccolta degli esercizi fatti con il framework Flutter fatti nella prima meta di quest'anno, ogni cartella contiene un esercizio diverso, l'insieme di tutti gli esercizi comprende la base per poter programmare un applicazione con flutter
